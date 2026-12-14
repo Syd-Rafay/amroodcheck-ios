@@ -1,0 +1,283 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		D8ADC96F5BCC5B44AD93AD3F /* AmroodCheckApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = FCC422B464AA5113AE88D689 /* AmroodCheckApp.swift */; };
+		DC6942C8E2765AE292084FED /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6726661B1C195949BF59DC20 /* Models.swift */; };
+		9ACFE3D8432F5E75830BAFBD /* APIClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA0F7780FFD85FB58588E08F /* APIClient.swift */; };
+		7FEE8CC28A6F5272AAF2F70A /* OnDeviceClassifier.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1205E8BECE63583F8F7F576D /* OnDeviceClassifier.swift */; };
+		A616A39CF6495620A8BE6987 /* ThemeAndArt.swift in Sources */ = {isa = PBXBuildFile; fileRef = DF3C6AB4179D55249D65EB35 /* ThemeAndArt.swift */; };
+		52DC0FB2B7FD5371B5FD13B1 /* ImagePickers.swift in Sources */ = {isa = PBXBuildFile; fileRef = 99439C973FEE5596A289D793 /* ImagePickers.swift */; };
+		F0026E9A11675DEA9A0A7CC5 /* WalkthroughView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E627D50B0B1570D86202AE2 /* WalkthroughView.swift */; };
+		01BB2DA3DB3E531DA099F86F /* ScanFlowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9B08476B571E5214BD06AD52 /* ScanFlowView.swift */; };
+		D740AE0384DD5A3ABAA71DDA /* HistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A9F1A4C96E35B90B47BFEEA /* HistoryView.swift */; };
+		5A4DEAE559C2567796F1001F /* AboutSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 36E6386198C759BE80BC6E40 /* AboutSettingsView.swift */; };
+		391CDCCC68CA56BFB7A58007 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 0CB9C030BCD05872AF182F6D /* Assets.xcassets */; };
+		BF8FB5E2B00A543E8428822A /* AmroodCheckCNN.mlpackage in Resources */ = {isa = PBXBuildFile; fileRef = 19532CC9CA3E5BF8BB9FCE73 /* AmroodCheckCNN.mlpackage */; };
+		73A1AF14F5455579A235102B /* AmroodCheckCNN_WB.mlpackage in Resources */ = {isa = PBXBuildFile; fileRef = 6EA10E13336056739E4097DD /* AmroodCheckCNN_WB.mlpackage */; };
+		67E37CDB080151B5A2FF4F23 /* AmroodCheckBaselines.json in Resources */ = {isa = PBXBuildFile; fileRef = 1416AD31A40053E2A13A66DB /* AmroodCheckBaselines.json */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		FCC422B464AA5113AE88D689 /* AmroodCheckApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AmroodCheckApp.swift; sourceTree = "<group>"; };
+		6726661B1C195949BF59DC20 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		DA0F7780FFD85FB58588E08F /* APIClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIClient.swift; sourceTree = "<group>"; };
+		1205E8BECE63583F8F7F576D /* OnDeviceClassifier.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnDeviceClassifier.swift; sourceTree = "<group>"; };
+		DF3C6AB4179D55249D65EB35 /* ThemeAndArt.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThemeAndArt.swift; sourceTree = "<group>"; };
+		99439C973FEE5596A289D793 /* ImagePickers.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImagePickers.swift; sourceTree = "<group>"; };
+		7E627D50B0B1570D86202AE2 /* WalkthroughView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WalkthroughView.swift; sourceTree = "<group>"; };
+		9B08476B571E5214BD06AD52 /* ScanFlowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScanFlowView.swift; sourceTree = "<group>"; };
+		3A9F1A4C96E35B90B47BFEEA /* HistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryView.swift; sourceTree = "<group>"; };
+		36E6386198C759BE80BC6E40 /* AboutSettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AboutSettingsView.swift; sourceTree = "<group>"; };
+		0CB9C030BCD05872AF182F6D /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		19532CC9CA3E5BF8BB9FCE73 /* AmroodCheckCNN.mlpackage */ = {isa = PBXFileReference; lastKnownFileType = folder.mlpackage; path = AmroodCheckCNN.mlpackage; sourceTree = "<group>"; };
+		6EA10E13336056739E4097DD /* AmroodCheckCNN_WB.mlpackage */ = {isa = PBXFileReference; lastKnownFileType = folder.mlpackage; path = AmroodCheckCNN_WB.mlpackage; sourceTree = "<group>"; };
+		1416AD31A40053E2A13A66DB /* AmroodCheckBaselines.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = AmroodCheckBaselines.json; sourceTree = "<group>"; };
+		8702E0E03CE053DE8D93088E /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		0412D44DEBFA57B687634EE4 /* AmroodCheck.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AmroodCheck.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		E52A8E7556C15D58B0612107 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		C89B0754CCE5572B99B797C4 /* AmroodCheck */ = {
+			isa = PBXGroup;
+			children = (
+				FCC422B464AA5113AE88D689 /* AmroodCheckApp.swift */,
+				6726661B1C195949BF59DC20 /* Models.swift */,
+				DA0F7780FFD85FB58588E08F /* APIClient.swift */,
+				1205E8BECE63583F8F7F576D /* OnDeviceClassifier.swift */,
+				DF3C6AB4179D55249D65EB35 /* ThemeAndArt.swift */,
+				99439C973FEE5596A289D793 /* ImagePickers.swift */,
+				7E627D50B0B1570D86202AE2 /* WalkthroughView.swift */,
+				9B08476B571E5214BD06AD52 /* ScanFlowView.swift */,
+				3A9F1A4C96E35B90B47BFEEA /* HistoryView.swift */,
+				36E6386198C759BE80BC6E40 /* AboutSettingsView.swift */,
+				0CB9C030BCD05872AF182F6D /* Assets.xcassets */,
+				19532CC9CA3E5BF8BB9FCE73 /* AmroodCheckCNN.mlpackage */,
+				6EA10E13336056739E4097DD /* AmroodCheckCNN_WB.mlpackage */,
+				1416AD31A40053E2A13A66DB /* AmroodCheckBaselines.json */,
+				8702E0E03CE053DE8D93088E /* Info.plist */,
+			);
+			path = AmroodCheck;
+			sourceTree = "<group>";
+		};
+		CAC350471BA15104B24966FE /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				0412D44DEBFA57B687634EE4 /* AmroodCheck.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		D4E23D98ED695F859EB6F508 = {
+			isa = PBXGroup;
+			children = (
+				C89B0754CCE5572B99B797C4 /* AmroodCheck */,
+				CAC350471BA15104B24966FE /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		C631BF2190E557B880D4F600 /* AmroodCheck */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 91EC5E8D448152059481B466 /* Build configuration list for PBXNativeTarget "AmroodCheck" */;
+			buildPhases = (
+				C0EB89F9B1EB5624A0C83656 /* Sources */,
+				E52A8E7556C15D58B0612107 /* Frameworks */,
+				C4B810708B84517EA4841D42 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AmroodCheck;
+			productName = AmroodCheck;
+			productReference = 0412D44DEBFA57B687634EE4 /* AmroodCheck.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		EA7BE4C12B8052AFBA025510 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1520;
+				LastUpgradeCheck = 1520;
+				TargetAttributes = {
+					C631BF2190E557B880D4F600 = {
+						CreatedOnToolsVersion = 15.2;
+					};
+				};
+			};
+			buildConfigurationList = 379AF3B9A5265A31A333B281 /* Build configuration list for PBXProject "AmroodCheck" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = D4E23D98ED695F859EB6F508;
+			productRefGroup = CAC350471BA15104B24966FE /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				C631BF2190E557B880D4F600 /* AmroodCheck */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		C4B810708B84517EA4841D42 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				391CDCCC68CA56BFB7A58007 /* Assets.xcassets in Resources */,
+				BF8FB5E2B00A543E8428822A /* AmroodCheckCNN.mlpackage in Resources */,
+				73A1AF14F5455579A235102B /* AmroodCheckCNN_WB.mlpackage in Resources */,
+				67E37CDB080151B5A2FF4F23 /* AmroodCheckBaselines.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		C0EB89F9B1EB5624A0C83656 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D8ADC96F5BCC5B44AD93AD3F /* AmroodCheckApp.swift in Sources */,
+				DC6942C8E2765AE292084FED /* Models.swift in Sources */,
+				9ACFE3D8432F5E75830BAFBD /* APIClient.swift in Sources */,
+				7FEE8CC28A6F5272AAF2F70A /* OnDeviceClassifier.swift in Sources */,
+				A616A39CF6495620A8BE6987 /* ThemeAndArt.swift in Sources */,
+				52DC0FB2B7FD5371B5FD13B1 /* ImagePickers.swift in Sources */,
+				F0026E9A11675DEA9A0A7CC5 /* WalkthroughView.swift in Sources */,
+				01BB2DA3DB3E531DA099F86F /* ScanFlowView.swift in Sources */,
+				D740AE0384DD5A3ABAA71DDA /* HistoryView.swift in Sources */,
+				5A4DEAE559C2567796F1001F /* AboutSettingsView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		6C5876FB467054D487D30D58 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		B957689625BC5566901ED708 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		55039738A21355EDBCBF0A36 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = AmroodCheck/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.amroodcheck.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		70AE47E3AEF5546E8E65EE88 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = AmroodCheck/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.amroodcheck.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		91EC5E8D448152059481B466 /* Build configuration list for PBXNativeTarget "AmroodCheck" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				55039738A21355EDBCBF0A36 /* Debug */,
+				70AE47E3AEF5546E8E65EE88 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		379AF3B9A5265A31A333B281 /* Build configuration list for PBXProject "AmroodCheck" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6C5876FB467054D487D30D58 /* Debug */,
+				B957689625BC5566901ED708 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = EA7BE4C12B8052AFBA025510 /* Project object */;
+}
